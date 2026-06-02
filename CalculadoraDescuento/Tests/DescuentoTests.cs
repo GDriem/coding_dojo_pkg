@@ -33,8 +33,17 @@ public class DescuentoTests
     }
 
     // PRÓXIMO TEST (R2) — descomentar cuando el anterior pase:
-    // [Fact]
-    // public void Calcular_TresPizzas_AplicaDiezPorCiento() { ... }
+    [Fact]
+    public void Calcular_TresPizzas_AplicaDiezPorCiento() {
+        // Arrange
+        var calc2 = new Descuento();
+
+        // Act
+        var resultado2 = calc2.Calcular(monto: 100m, cantidadPizzas: 3);
+
+        // Assert
+        Assert.Equal(270m, resultado2);
+    }
 
     // R3: monto > 1000 → 5% adicional
     // R4: 3+ pizzas Y monto > 1000 → 15% total
