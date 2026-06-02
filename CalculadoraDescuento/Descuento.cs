@@ -24,7 +24,9 @@ public class Descuento
 
     public decimal Calcular(decimal monto, int cantidadPizzas)
     {
-        // TODO: implementar siguiendo TDD
-        throw new NotImplementedException();
+        if(cantidadPizzas==1){
+            return monto;
+        }
+        return monto;
     }
 }
