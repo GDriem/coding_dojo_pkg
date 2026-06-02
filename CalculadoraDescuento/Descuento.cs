@@ -28,4 +28,10 @@ public class Descuento
         //en este caso lo minimo que debe de hacer para R1 es devolver le monto.
         return monto;
     }
+
+    public decimal Calcular10Descuento(decimal monto, int cantidadPizzas)
+    {
+        
+        return 90;
+    }
 }

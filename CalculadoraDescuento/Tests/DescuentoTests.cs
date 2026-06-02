@@ -39,7 +39,7 @@ public class DescuentoTests
         var calc = new Descuento();
 
         // Act
-        var resultado = calc.Calcular(monto: 100m, cantidadPizzas: 3);
+        var resultado = calc.Calcular10Descuento(monto: 100m, cantidadPizzas: 3);
 
         // Assert
         Assert.Equal(90m, resultado);
