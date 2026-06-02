@@ -31,7 +31,7 @@ public class Descuento
 
     public decimal Calcular10Descuento(decimal monto, int cantidadPizzas)
     {
-        
-        return 90;
+        if (cantidadPizzas >= 3) return monto * 0.9m;
+        return monto;
     }
 }
