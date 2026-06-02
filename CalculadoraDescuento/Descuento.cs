@@ -26,6 +26,6 @@ public class Descuento
     {
         
         //en este caso lo minimo que debe de hacer para R1 es devolver le monto.
-        return 100;
+        return monto;
     }
 }
