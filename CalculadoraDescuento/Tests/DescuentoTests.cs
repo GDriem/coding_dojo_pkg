@@ -32,6 +32,19 @@ public class DescuentoTests
         Assert.Equal(100m, resultado);
     }
 
+    [Fact]
+    public void Calcular_TresPizzas_Descuento()
+    {
+        // Arrange
+        var calc = new Descuento();
+
+        // Act
+        var resultado = calc.Calcular10Descuento(monto: 100m, cantidadPizzas: 3);
+
+        // Assert
+        Assert.Equal(90m, resultado);
+    }
+
     // PRÓXIMO TEST (R2) — descomentar cuando el anterior pase:
     // [Fact]
     // public void Calcular_TresPizzas_AplicaDiezPorCiento() { ... }

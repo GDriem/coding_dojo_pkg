@@ -24,7 +24,14 @@ public class Descuento
 
     public decimal Calcular(decimal monto, int cantidadPizzas)
     {
-        // TODO: implementar siguiendo TDD
-        throw new NotImplementedException();
+        
+        //en este caso lo minimo que debe de hacer para R1 es devolver le monto.
+        return monto;
+    }
+
+    public decimal Calcular10Descuento(decimal monto, int cantidadPizzas)
+    {
+        if (cantidadPizzas >= 3) return monto * 0.9m;
+        return monto;
     }
 }
